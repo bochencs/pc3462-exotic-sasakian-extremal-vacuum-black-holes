@@ -1,0 +1,15 @@
+=== Lean 4.35.0 (-DwarningAsError=true) on PC3462.lean ===
+'Radial.factorRigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radial.horizonSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radial.jetRigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radial.inversePower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radial.radialDerivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radial.vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radial.extremal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radial.exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radial.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Python offline verifier (python3 -I -B verify_pc3462.py) ===
+D=7: all 49 Ricci components pass at 105 radii (polynomial degree bound 104).
+D=9: all 81 Ricci components pass at 129 radii (polynomial degree bound 128).
+Extremality and near-horizon coefficients pass.
